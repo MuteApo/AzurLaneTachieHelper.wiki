@@ -11,10 +11,10 @@
 
 以dafeng_h（大凤誓约）为例
 
-![file_hierarchy](https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/c0dafa78-d72e-4b39-80f4-c7b2071b0ae2)
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/c0dafa78-d72e-4b39-80f4-c7b2071b0ae2" height="200" />
 
-* 顶层文件夹名称随意，此处需存放立绘的元数据（游戏文件夹AssetBundles\painting下不带_tex的文件），请注意与表情差分文件区分，它们具有相同的文件名
-* painting文件夹下存放立绘的各个依赖项（游戏文件夹AssetBundles\painting下所有带有_tex后缀的文件），也就是立绘每个图层的资源包
+* 顶层文件夹名称随意，此处需存放立绘的元数据（游戏文件夹AssetBundles\painting下**不带_tex后缀**的文件），请注意与表情差分文件区分，它们具有相同的文件名
+* painting文件夹下存放立绘的各个依赖项（游戏文件夹AssetBundles\painting下所有**带_tex后缀**的文件），也就是立绘每个图层的资源包
 * paintingface文件夹下存放立绘的表情差分，来自游戏文件夹AssetBundles\paintingface，请注意与元数据文件区分，它们具有相同的文件名
 
 需要注意，_n立绘与本体立绘使用不同的mesh，本质上可以认为是两个立绘
@@ -27,12 +27,62 @@
 
 ## 立绘拆包
 
-以dafeng_h（大凤誓约）为例。
+以dafeng_h（大凤誓约）为例
 
 启动工具，点击文件->打开元数据，选择dafeng_h
 
-若目录结构放置正确，工具能自行检测并读取依赖项。
+若目录结构放置正确，工具能自行检测并读取依赖项
 
-表格中显示了部件名称与完整路径，用于确认自动解析的结果是否正确
+表格中显示了部件名称与完整路径，用于确认自动解析的结果是否正确：
 
-![open_meta](https://raw.githubusercontent.com/MuteApo/MyPics/master/AzurLaneTachieHelper/20230724223454.png?token=AP3QHBHV2WRO3NMTP5ARCULEX2GEY | height=200)
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/4bc349e9-9985-47ae-a771-385a840f617a" height="650" />
+
+点击编辑->解包立绘，选择导出文件夹，解包成功后提示导出的Photoshop文档路径：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/757559d3-d893-43e9-9fe0-608f4af8ec51" height="125" />
+
+立绘解包产物（dafeng_h.psd）包含立绘的所有图层（dafeng_h_rw、dafeng_h）和表情差分（7个）：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/8a9dafb9-e9e7-4694-9916-08d4768c45c7" height="375" />
+
+## 立绘编辑（略）
+
+原始立绘使用mesh对贴图进行压缩，以减小资源包的体积，坏处则是画布区域受到限制，超出mesh框的部分会被裁剪
+
+工具封包时会进行mesh替换，去除mesh框限制
+
+立绘的各个图层分别导出为png，**长宽**与**画布大小**相同，**文件名**与**图层名**一致：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/c506973a-0a0b-4ea7-b533-5a0b0f060f7f" height="150" />
+
+表情差分各个图层分别导出为png，**长宽**与**画布大小**相同，**文件名**与**图层名**一致，并放入同一文件夹中，例如（新建一个文件夹用来放置表情差分，文件夹名称任意）：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/e0ff1b7c-92e2-4c6c-9cf3-4f3fabe51a80" height="175" />
+
+## 立绘封包
+
+点击文件->导入立绘，选择**要替换**的贴图（可多选），不做修改的立绘图层不需要导入
+
+点击文件->导入表情差分，选择表情差分贴图所在的文件夹
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/5d80e7d0-e08e-4fbd-904f-8cd0e2c7c818" height="650" />
+
+点击编辑->封包立绘，选择导出文件夹，封包成功后提示导出的资源包路径：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/2dee8784-7929-4291-bd88-8fdb5aee7613" height="150" />
+
+### 高级模式
+
+表格内的裁剪栏的单选框可以控制从全图中裁剪出表情框，还是保留原样不变
+
+**警告**：一般维持工具默认值，不需要改动，**否则可能导致游戏文件损坏**，除非完全理解改动对工具行为产生的影响
+
+## 成果展示
+
+封包前：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/35396882-f765-4bb4-8510-92a3a97f7676" height="400" />
+
+封包后：
+
+<img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/68787c8d-9000-4562-a031-776dfeb87f48" height="400" />
