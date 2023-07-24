@@ -25,7 +25,7 @@
 
 表情差分是可选的，工具可以单独对立绘进行处理，不要求两个同时都有
 
-## 立绘拆包
+# 立绘拆包
 
 以dafeng_h（大凤誓约）为例
 
@@ -45,7 +45,7 @@
 
 <img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/8a9dafb9-e9e7-4694-9916-08d4768c45c7" height="375" />
 
-## 立绘编辑（略）
+# 立绘编辑（略）
 
 原始立绘使用mesh对贴图进行压缩，以减小资源包的体积，坏处则是画布区域受到限制，超出mesh框的部分会被裁剪
 
@@ -59,7 +59,7 @@
 
 <img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/e0ff1b7c-92e2-4c6c-9cf3-4f3fabe51a80" height="175" />
 
-## 立绘封包
+# 立绘封包
 
 点击文件->导入立绘，选择**要替换**的贴图（可多选），不做修改的立绘图层不需要导入
 
@@ -71,13 +71,13 @@
 
 <img src="https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/2dee8784-7929-4291-bd88-8fdb5aee7613" height="150" />
 
-### 高级模式
+## 高级模式
 
 表格内的裁剪栏的单选框可以控制从全图中裁剪出表情框，还是保留原样不变
 
 **警告**：一般维持工具默认值，不需要改动，**否则可能导致游戏文件损坏**，除非完全理解改动对工具行为产生的影响
 
-## 成果展示
+# 成果展示
 
 封包前：
 
