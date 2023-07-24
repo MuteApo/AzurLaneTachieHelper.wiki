@@ -11,7 +11,7 @@
 
 以dafeng_h（大凤誓约）为例
 
-![file_hierachy](https://raw.githubusercontent.com/MuteApo/MyPics/master/AzurLaneTachieHelper/20230724221650.png?token=AP3QHBASM6M4WQ6Y74AASDLEX2EBA)
+![file_hierarchy](https://github.com/MuteApo/AzurLaneTachieHelper/assets/66519940/c0dafa78-d72e-4b39-80f4-c7b2071b0ae2)
 
 * 顶层文件夹名称随意，此处需存放立绘的元数据（游戏文件夹AssetBundles\painting下不带_tex的文件），请注意与表情差分文件区分，它们具有相同的文件名
 * painting文件夹下存放立绘的各个依赖项（游戏文件夹AssetBundles\painting下所有带有_tex后缀的文件），也就是立绘每个图层的资源包
